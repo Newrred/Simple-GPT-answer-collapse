@@ -1,0 +1,11 @@
+# Local packaging output
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary test output
+.playwright-mcp/
